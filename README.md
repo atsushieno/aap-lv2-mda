@@ -1,4 +1,4 @@
-# aap-lv2-mda: mda-lv2 plugins ported to Audio Plugins For Android
+# aap-lv2-mda: mda-lv2 plugins ported to AOSP Audio Plugins
 
 This repository is for ports of [mda-lv2](https://gitlab.com/drobilla/mda-lv2) plugins example for [AAP](https://github.com/atsushieno/aap-core/). It is powered by LV2 using [aap-lv2](https://github.com/atsushieno/aap-lv2/).
 
